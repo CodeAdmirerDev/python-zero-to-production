@@ -87,22 +87,22 @@ This 30-day curriculum bridges both worlds. **Every single concept** follows a s
 
 ---
 
-### Week 4: Production Engineering, System Design & Capstone (`Expert`) — ⏳ Planned
+### Week 4: Production Engineering, System Design & Capstone (`Expert`) — ✅ Ready
 > Architect, secure, observe, containerize, and ship production Python services.
 
 | Day | Topic | Core Focus | Status |
 | :--- | :--- | :--- | :--- |
-| **Day 22** | [Clean Architecture, DI & 12-Factor Config](week-04-production-engineering-and-capstone/day-22-clean-architecture-and-config.md) | `pydantic-settings`, hexagonal boundaries | ⏳ Planned |
-| **Day 23** | [Production APIs with FastAPI & Pydantic v2](week-04-production-engineering-and-capstone/day-23-fastapi-production-apis.md) | Lifespan, dependency injection, error schemas | ⏳ Planned |
-| **Day 24** | [Databases, SQLAlchemy 2.0 Async & Migrations](week-04-production-engineering-and-capstone/day-24-sqlalchemy-async-and-migrations.md) | Async sessions, N+1 prevention, Alembic | ⏳ Planned |
-| **Day 25** | [Structured Logging (`structlog`) & OpenTelemetry](week-04-production-engineering-and-capstone/day-25-logging-and-observability.md) | Correlation IDs, metrics, distributed tracing | ⏳ Planned |
-| **Day 26** | [Security, Auth (JWT/OAuth2) & Supply Chain](week-04-production-engineering-and-capstone/day-26-security-and-auth.md) | OWASP API Top 10, secret handling, `uv` lockfiles | ⏳ Planned |
-| **Day 27** | [Packaging, Multi-Stage Docker (`uv`) & CI/CD](week-04-production-engineering-and-capstone/day-27-docker-packaging-and-cicd.md) | Non-root containers, GitHub Actions quality gates | ⏳ Planned |
-| **Day 28** | [Design Patterns & Distributed Queues in Python](week-04-production-engineering-and-capstone/day-28-design-patterns-and-queues.md) | Strategy, Factory, Outbox, idempotent workers | ⏳ Planned |
-| **Day 29** | [**Capstone Project**: Async Webhook & Job Processor](week-04-production-engineering-and-capstone/day-29-capstone-project.md) | End-to-end production service with tests & Docker | ⏳ Planned |
-| **Day 30** | [**Final Mock Interview**: Coding & System Design](week-04-production-engineering-and-capstone/day-30-final-mock-interview.md) | Full simulated FAANG + Enterprise Architect round | ⏳ Planned |
-| **Labs** | [Week 4 Practice Labs (Easy → Medium → Difficult)](week-04-production-engineering-and-capstone/practice-labs.md) | FastAPI health/metrics, async DB repo, Docker CI | ⏳ Planned |
-| **Interview** | [Week 4 Top 10 Interview Questions](week-04-production-engineering-and-capstone/interview-questions.md) | System Design, FastAPI, DB scaling, Security | ⏳ Planned |
+| **Day 22** | [Clean Architecture, DI & 12-Factor Config](week-04-production-engineering-and-capstone/day-22-clean-architecture-and-config.md) | `pydantic-settings`, hexagonal boundaries | ✅ Ready |
+| **Day 23** | [Production APIs with FastAPI & Pydantic v2](week-04-production-engineering-and-capstone/day-23-fastapi-production-apis.md) | Lifespan, dependency injection, error schemas | ✅ Ready |
+| **Day 24** | [Databases, SQLAlchemy 2.0 Async & Migrations](week-04-production-engineering-and-capstone/day-24-sqlalchemy-async-and-migrations.md) | Async sessions, N+1 prevention, Alembic | ✅ Ready |
+| **Day 25** | [Structured Logging (`structlog`) & OpenTelemetry](week-04-production-engineering-and-capstone/day-25-logging-and-observability.md) | Correlation IDs, metrics, distributed tracing | ✅ Ready |
+| **Day 26** | [Security, Auth (JWT/OAuth2) & Supply Chain](week-04-production-engineering-and-capstone/day-26-security-and-auth.md) | OWASP API Top 10, secret handling, `uv` lockfiles | ✅ Ready |
+| **Day 27** | [Packaging, Multi-Stage Docker (`uv`) & CI/CD](week-04-production-engineering-and-capstone/day-27-docker-packaging-and-cicd.md) | Non-root containers, GitHub Actions quality gates | ✅ Ready |
+| **Day 28** | [Design Patterns & Distributed Queues in Python](week-04-production-engineering-and-capstone/day-28-design-patterns-and-queues.md) | Strategy, Factory, Outbox, idempotent workers | ✅ Ready |
+| **Day 29** | [**Capstone Project**: Async Webhook & Job Processor](week-04-production-engineering-and-capstone/day-29-capstone-project.md) | End-to-end production service with tests & Docker | ✅ Ready |
+| **Day 30** | [**Final Mock Interview**: Coding & System Design](week-04-production-engineering-and-capstone/day-30-final-mock-interview.md) | Full simulated FAANG + Enterprise Architect round | ✅ Ready |
+| **Labs** | [Week 4 Practice Labs (Easy → Medium → Difficult)](week-04-production-engineering-and-capstone/practice-labs.md) | FastAPI health/metrics, async DB repo, Docker CI | ✅ Ready |
+| **Interview** | [Week 4 Top 10 Interview Questions](week-04-production-engineering-and-capstone/interview-questions.md) | System Design, FastAPI, DB scaling, Security | ✅ Ready |
 
 ---
 
