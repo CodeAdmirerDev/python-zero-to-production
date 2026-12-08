@@ -70,20 +70,20 @@ This 30-day curriculum bridges both worlds. **Every single concept** follows a s
 
 ---
 
-### Week 3: Advanced Python, Concurrency & Internals (`Advanced`) — ⏳ Planned
+### Week 3: Advanced Python, Concurrency & Internals (`Advanced`) — ✅ Ready
 > Master Python internals, memory optimization, static typing at scale, and high-throughput concurrency.
 
 | Day | Topic | Core Focus | Status |
 | :--- | :--- | :--- | :--- |
-| **Day 15** | [Advanced Typing: Generics, `ParamSpec` & `mypy`](week-03-advanced-python-and-concurrency/day-15-advanced-typing.md) | PEP 695 generics, `TypeGuard`, strict `mypy`/`pyright` | ⏳ Planned |
-| **Day 16** | [Descriptors, Properties & Metaclasses](week-03-advanced-python-and-concurrency/day-16-descriptors-and-metaclasses.md) | `__get__`/`__set__`, `__init_subclass__`, metaclass risks | ⏳ Planned |
-| **Day 17** | [Memory Management, GC, `__slots__` & `weakref`](week-03-advanced-python-and-concurrency/day-17-memory-gc-and-slots.md) | Refcounting, cyclic GC, memory footprint reduction | ⏳ Planned |
-| **Day 18** | [GIL, Threading, Multiprocessing & Free-Threading](week-03-advanced-python-and-concurrency/day-18-gil-threading-and-multiprocessing.md) | I/O vs CPU-bound, `ThreadPoolExecutor`, PEP 703 | ⏳ Planned |
-| **Day 19** | [AsyncIO Deep Dive: Event Loop & `TaskGroup`](week-03-advanced-python-and-concurrency/day-19-asyncio-deep-dive.md) | Coroutines, structured concurrency, backpressure | ⏳ Planned |
-| **Day 20** | [Async Networking, `httpx`, Retries & Rate Limiting](week-03-advanced-python-and-concurrency/day-20-async-networking-and-httpx.md) | Connection pooling, timeouts, circuit breakers | ⏳ Planned |
-| **Day 21** | [Profiling, Benchmarking & Optimization](week-03-advanced-python-and-concurrency/day-21-profiling-and-optimization.md) | `cProfile`, `py-spy`, `tracemalloc`, algorithmic wins | ⏳ Planned |
-| **Labs** | [Week 3 Practice Labs (Easy → Medium → Difficult)](week-03-advanced-python-and-concurrency/practice-labs.md) | Async scraper, rate-limited worker pool, profiler lab | ⏳ Planned |
-| **Interview** | [Week 3 Top 10 Interview Questions](week-03-advanced-python-and-concurrency/interview-questions.md) | GIL, AsyncIO, Memory/GC, Descriptors | ⏳ Planned |
+| **Day 15** | [Advanced Typing: Generics, `ParamSpec` & `mypy`](week-03-advanced-python-and-concurrency/day-15-advanced-typing.md) | PEP 695 generics, `TypeGuard`, strict `mypy`/`pyright` | ✅ Ready |
+| **Day 16** | [Descriptors, Properties & Metaclasses](week-03-advanced-python-and-concurrency/day-16-descriptors-and-metaclasses.md) | `__get__`/`__set__`, `__init_subclass__`, metaclass risks | ✅ Ready |
+| **Day 17** | [Memory Management, GC, `__slots__` & `weakref`](week-03-advanced-python-and-concurrency/day-17-memory-gc-and-slots.md) | Refcounting, cyclic GC, memory footprint reduction | ✅ Ready |
+| **Day 18** | [GIL, Threading, Multiprocessing & Free-Threading](week-03-advanced-python-and-concurrency/day-18-gil-threading-and-multiprocessing.md) | I/O vs CPU-bound, `ThreadPoolExecutor`, PEP 703 | ✅ Ready |
+| **Day 19** | [AsyncIO Deep Dive: Event Loop & `TaskGroup`](week-03-advanced-python-and-concurrency/day-19-asyncio-deep-dive.md) | Coroutines, structured concurrency, backpressure | ✅ Ready |
+| **Day 20** | [Async Networking, `httpx`, Retries & Rate Limiting](week-03-advanced-python-and-concurrency/day-20-async-networking-and-httpx.md) | Connection pooling, timeouts, circuit breakers | ✅ Ready |
+| **Day 21** | [Profiling, Benchmarking & Optimization](week-03-advanced-python-and-concurrency/day-21-profiling-and-optimization.md) | `cProfile`, `py-spy`, `tracemalloc`, algorithmic wins | ✅ Ready |
+| **Labs** | [Week 3 Practice Labs (Easy → Medium → Difficult)](week-03-advanced-python-and-concurrency/practice-labs.md) | Async scraper, rate-limited worker pool, profiler lab | ✅ Ready |
+| **Interview** | [Week 3 Top 10 Interview Questions](week-03-advanced-python-and-concurrency/interview-questions.md) | GIL, AsyncIO, Memory/GC, Descriptors | ✅ Ready |
 
 ---
 
