@@ -53,20 +53,20 @@ This 30-day curriculum bridges both worlds. **Every single concept** follows a s
 
 ---
 
-### Week 2: Intermediate Python, OOP & Testing (`Intermediate`) — ⏳ Planned
+### Week 2: Intermediate Python, OOP & Testing (`Intermediate`) — ✅ Ready
 > Transition from scripting to modular, testable, object-oriented software design.
 
 | Day | Topic | Core Focus | Status |
 | :--- | :--- | :--- | :--- |
-| **Day 08** | [OOP Fundamentals & Dunder Methods](week-02-intermediate-python-and-oop/day-08-oop-and-dunder-methods.md) | Classes, `__repr__`, `__eq__`, `__hash__`, encapsulation | ⏳ Planned |
-| **Day 09** | [Inheritance, Composition, ABCs & Protocols](week-02-intermediate-python-and-oop/day-09-inheritance-composition-and-protocols.md) | MRO, composition over inheritance, `Protocol` | ⏳ Planned |
-| **Day 10** | [Dataclasses, `Enum`, `NamedTuple` & Pydantic v2](week-02-intermediate-python-and-oop/day-10-dataclasses-and-pydantic-v2.md) | `frozen=True`, `slots=True`, Pydantic validation | ⏳ Planned |
-| **Day 11** | [Closures, Higher-Order Functions & Decorators](week-02-intermediate-python-and-oop/day-11-closures-and-decorators.md) | `functools.wraps`, parameterized decorators, `lru_cache` | ⏳ Planned |
-| **Day 12** | [Iterators, Generators & `itertools`](week-02-intermediate-python-and-oop/day-12-iterators-and-generators.md) | Lazy evaluation, `yield`, `yield from`, streaming | ⏳ Planned |
-| **Day 13** | [Context Managers & Resource Lifecycle](week-02-intermediate-python-and-oop/day-13-context-managers.md) | `__enter__`/`__exit__`, `@contextmanager`, `ExitStack` | ⏳ Planned |
-| **Day 14** | [Testing with `pytest`, Fixtures, Mocking & Coverage](week-02-intermediate-python-and-oop/day-14-pytest-and-tdd.md) | `parametrize`, `monkeypatch`, `unittest.mock`, TDD | ⏳ Planned |
-| **Labs** | [Week 2 Practice Labs (Easy → Medium → Difficult)](week-02-intermediate-python-and-oop/practice-labs.md) | Plugin registry, streaming parser, retry decorator | ⏳ Planned |
-| **Interview** | [Week 2 Top 10 Interview Questions](week-02-intermediate-python-and-oop/interview-questions.md) | OOP, MRO, Generators, Decorators, Pytest | ⏳ Planned |
+| **Day 08** | [OOP Fundamentals & Dunder Methods](week-02-intermediate-python-and-oop/day-08-oop-and-dunder-methods.md) | Classes, `__repr__`, `__eq__`, `__hash__`, encapsulation | ✅ Ready |
+| **Day 09** | [Inheritance, Composition, ABCs & Protocols](week-02-intermediate-python-and-oop/day-09-inheritance-composition-and-protocols.md) | MRO, composition over inheritance, `Protocol` | ✅ Ready |
+| **Day 10** | [Dataclasses, `Enum`, `NamedTuple` & Pydantic v2](week-02-intermediate-python-and-oop/day-10-dataclasses-and-pydantic-v2.md) | `frozen=True`, `slots=True`, Pydantic validation | ✅ Ready |
+| **Day 11** | [Closures, Higher-Order Functions & Decorators](week-02-intermediate-python-and-oop/day-11-closures-and-decorators.md) | `functools.wraps`, parameterized decorators, `lru_cache` | ✅ Ready |
+| **Day 12** | [Iterators, Generators & `itertools`](week-02-intermediate-python-and-oop/day-12-iterators-and-generators.md) | Lazy evaluation, `yield`, `yield from`, streaming | ✅ Ready |
+| **Day 13** | [Context Managers & Resource Lifecycle](week-02-intermediate-python-and-oop/day-13-context-managers.md) | `__enter__`/`__exit__`, `@contextmanager`, `ExitStack` | ✅ Ready |
+| **Day 14** | [Testing with `pytest`, Fixtures, Mocking & Coverage](week-02-intermediate-python-and-oop/day-14-pytest-and-tdd.md) | `parametrize`, `monkeypatch`, `unittest.mock`, TDD | ✅ Ready |
+| **Labs** | [Week 2 Practice Labs (Easy → Medium → Difficult)](week-02-intermediate-python-and-oop/practice-labs.md) | Value object, streaming parser, retryable payment service | ✅ Ready |
+| **Interview** | [Week 2 Top 10 Interview Questions](week-02-intermediate-python-and-oop/interview-questions.md) | OOP, MRO, Generators, Decorators, Pytest | ✅ Ready |
 
 ---
 
@@ -124,8 +124,8 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 
 # 2. Clone this repository
-git clone https://github.com/CodeAdmirerDev/python-overview.git
-cd python-overview
+git clone https://github.com/CodeAdmirerDev/python-zero-to-production.git
+cd python-zero-to-production
 
 # 3. Install Python 3.13+ via uv and create a sandbox environment
 uv python install 3.13
